@@ -1,27 +1,93 @@
+<!-- ========================================================= -->
+<!--                    RUDRA J DAVE                           -->
+<!--                    GITHUB PROFILE                         -->
+<!-- ========================================================= -->
+
+<!-- ========================= HERO ========================== -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wavy&height=220&color=gradient&customColorList=0,2,4,6,8,10&animation=fadeIn&fontColor=ffffff&fontSize=60&text=RUDRA%20J%20DAVE&desc=Full%20Stack%20Developer%20|%20React%20|%20.NET%20|%20AI%20Prompts&descSize=20&descAlign=62&descAlignY=78" alt="Rudra J Dave Hero Banner" width="100%" />
+  <img
+    src="rudra-j-dave-final-static-github.gif"
+    alt="Rudra J Dave - Full Stack Developer"
+    width="100%"
+  />
+</p>
+
+<br>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=24&duration=3000&pause=1000&color=C47F3C&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React.js+Developer;.NET+Developer;Prompt+Engineer;Vibe+Coder;Building+%7C+Learning+%7C+Creating"
+    alt="Typing animation"
+  />
+</p>
+
+<br>
+
+<!-- ======================= INTRO =========================== -->
+
+<h2 align="center">
+  <code>~/whoami</code>
+</h2>
+
+<p align="center">
+  <strong>Rudra J Dave</strong>
+  <br>
+  <sub>Full Stack Developer • React.js Developer • .NET Developer</sub>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RJD1926&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" alt="Profile Views Count" />
-  <img src="https://img.shields.io/github/followers/RJD1926?style=flat-square&color=blue&logo=github&label=Followers" alt="GitHub Followers" />
-  <img src="https://img.shields.io/badge/Status-Coding%20%E2%80%A2%20Building-success?style=flat-square&logo=git&logoColor=white" alt="Status" />
+  <sub>
+    Building modern web applications, exploring AI-assisted development,
+    and turning ideas into real-world projects.
+  </sub>
 </p>
 
----
+<br>
+
+<!-- ======================= SOCIAL ========================== -->
+
+<p align="center">
+
+<a href="https://github.com/RJD1926">
+<img src="https://img.shields.io/badge/GitHub-RJD1926-622B14?style=for-the-badge&logo=github&logoColor=E4D6A9">
+</a>
+
+<a href="https://rudradavee.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-995F2F?style=for-the-badge&logo=googlechrome&logoColor=E4D6A9">
+</a>
+
+<a href="https://rudradavee.netlify.app/blog">
+<img src="https://img.shields.io/badge/Blog-Read-B07035?style=for-the-badge&logo=rss&logoColor=E4D6A9">
+</a>
+
+<a href="https://www.linkedin.com/in/rudra-dave-841750378/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-978F66?style=for-the-badge&logo=linkedin&logoColor=1A1208">
+</a>
+
+</p>
+
+<br>
+
+<!-- ========================================================= -->
+<!--                         ABOUT                             -->
+<!-- ========================================================= -->
+
+## `🧑‍💻 About Me`
 
 ```text
-┌──(RJD1926㉿github)-[~/developer/portfolio]
-└─$ whoami
-
-Rudra J Dave
-
-┌──(RJD1926㉿github)-[~/developer/portfolio]
-└─$ role
-
-Full Stack Developer | Frontend & Backend Specialist
-
-┌──(RJD1926㉿github)-[~/developer/portfolio]
-└─$ focus
-
-Web Development • React.js • .NET • C# • JavaScript • AI-assisted Development
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  Hello, I'm Rudra J Dave                                   │
+│                                                             │
+│  Full Stack Developer                                      │
+│  React.js Developer                                        │
+│  .NET Developer                                            │
+│  Prompt Engineer                                           │
+│  Vibe Coder                                                │
+│                                                             │
+│  I enjoy building modern web applications,                 │
+│  experimenting with new technologies,                       │
+│  and solving problems through code.                         │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
