@@ -7,7 +7,7 @@
 
 <p align="center">
   <img
-    src="rudra-j-dave-final-static-github.gif"
+    src="rudra-j-dave-sanskrit-fullstack.gif"
     alt="Rudra J Dave - Full Stack Developer"
     width="100%"
   />
