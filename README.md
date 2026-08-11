@@ -1,93 +1,134 @@
-<!-- ========================================================= -->
-<!--                    RUDRA J DAVE                           -->
-<!--                    GITHUB PROFILE                         -->
-<!-- ========================================================= -->
+<div align="center">
 
-<!-- ========================= HERO ========================== -->
+<img src="./assets/rudra-j-dave-final-static-github.gif" alt="Rudra J Dave banner" width="100%" />
 
-<p align="center">
-  <img
-    src="rudra-j-dave-sanskrit-fullstack.gif"
-    alt="Rudra J Dave - Full Stack Developer"
-    width="100%"
-  />
-</p>
+<h1>Hi there, I'm Rudra J Dave 👨‍💻👋</h1>
 
-<br>
+<h3>
+a.k.a.
+<a href="https://github.com/RJD1926">@RJD1926</a>
+on GitHub
+</h3>
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=24&duration=3000&pause=1000&color=C47F3C&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React.js+Developer;.NET+Developer;Prompt+Engineer;Vibe+Coder;Building+%7C+Learning+%7C+Creating"
-    alt="Typing animation"
-  />
-</p>
+<img
+src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=20&duration=3000&pause=800&color=C47F3C&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React.js+Developer;JavaScript+Developer;.NET+%7C+C%23+Developer;Prompt+Engineer+%7C+Vibe+Coder;Building+%7C+Learning+%7C+Creating"
+alt="Typing SVG"
+/>
+
+</div>
 
 <br>
 
-<!-- ======================= INTRO =========================== -->
+## 👨‍💻 About Me
 
-<h2 align="center">
-  <code>~/whoami</code>
-</h2>
+Full Stack Developer • React.js Developer • JavaScript Developer • .NET / C# Developer • Prompt Engineer • Vibe Coder • UI/UX Enthusiast 💻⚡
 
-<p align="center">
-  <strong>Rudra J Dave</strong>
-  <br>
-  <sub>Full Stack Developer • React.js Developer • .NET Developer</sub>
-</p>
-
-<p align="center">
-  <sub>
-    Building modern web applications, exploring AI-assisted development,
-    and turning ideas into real-world projects.
-  </sub>
-</p>
+- 🌐 Portfolio: **[rudradavee.netlify.app](https://rudradavee.netlify.app/)**
+- ✍️ Blog: **[rudradavee.netlify.app/blog](https://rudradavee.netlify.app/blog)**
+- 💻 GitHub: **[@RJD1926](https://github.com/RJD1926)**
+- 💼 LinkedIn: **[Rudra J Dave](https://www.linkedin.com/in/rudra-dave-841750378/)**
 
 <br>
 
-<!-- ======================= SOCIAL ========================== -->
+## 📌 Pinned Projects
 
-<p align="center">
+> 🚢 **[PortPass Management System](https://github.com/RJD1926)** — Modern maritime / smart-port management system UI built with React.js and SCSS.
 
-<a href="https://github.com/RJD1926">
-<img src="https://img.shields.io/badge/GitHub-RJD1926-622B14?style=for-the-badge&logo=github&logoColor=E4D6A9">
-</a>
+> 🧩 **[leetcode-code-solve](https://github.com/RJD1926/leetcode-code-solve)** — Programming and problem-solving solutions.
 
-<a href="https://rudradavee.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-995F2F?style=for-the-badge&logo=googlechrome&logoColor=E4D6A9">
-</a>
+> 🌐 **[portfolio-website](https://github.com/RJD1926/portfolio-website)** — Personal portfolio website showcasing projects, skills and development work.
 
-<a href="https://rudradavee.netlify.app/blog">
-<img src="https://img.shields.io/badge/Blog-Read-B07035?style=for-the-badge&logo=rss&logoColor=E4D6A9">
-</a>
-
-<a href="https://www.linkedin.com/in/rudra-dave-841750378/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-978F66?style=for-the-badge&logo=linkedin&logoColor=1A1208">
-</a>
-
-</p>
+> ☀️ **[solar-system-](https://github.com/RJD1926/solar-system-)** — Interactive solar system visualization project.
 
 <br>
 
-<!-- ========================================================= -->
-<!--                         ABOUT                             -->
-<!-- ========================================================= -->
+## 🛠️ Tech Stack
 
-## `🧑‍💻 About Me`
+<div align="center">
+
+<!-- Frontend -->
+
+<img src="https://img.shields.io/badge/HTML5-1A1208?style=for-the-badge&logo=html5&logoColor=E4D6A9" />
+
+<img src="https://img.shields.io/badge/CSS3-261B0E?style=for-the-badge&logo=css3&logoColor=E4D6A9" />
+
+<img src="https://img.shields.io/badge/SCSS-622B14?style=for-the-badge&logo=sass&logoColor=E4D6A9" />
+
+<img src="https://img.shields.io/badge/JavaScript-7A3519?style=for-the-badge&logo=javascript&logoColor=E4D6A9" />
+
+<img src="https://img.shields.io/badge/React.js-995F2F?style=for-the-badge&logo=react&logoColor=E4D6A9" />
+
+<br>
+
+<!-- Backend -->
+
+<img src="https://img.shields.io/badge/C%23-622B14?style=for-the-badge&logo=csharp&logoColor=E4D6A9" />
+
+<img src="https://img.shields.io/badge/.NET-7A3519?style=for-the-badge&logo=dotnet&logoColor=E4D6A9" />
+
+<br>
+
+<!-- Tools -->
+
+<img src="https://img.shields.io/badge/Git-995F2F?style=for-the-badge&logo=git&logoColor=E4D6A9" />
+
+<img src="https://img.shields.io/badge/GitHub-B07035?style=for-the-badge&logo=github&logoColor=1A1208" />
+
+<img src="https://img.shields.io/badge/VS_Code-978F66?style=for-the-badge&logo=visualstudiocode&logoColor=1A1208" />
+
+<img src="https://img.shields.io/badge/Netlify-B0A878?style=for-the-badge&logo=netlify&logoColor=1A1208" />
+
+<br>
+
+<!-- AI / Development -->
+
+<img src="https://img.shields.io/badge/AI-622B14?style=for-the-badge&logo=openai&logoColor=E4D6A9" />
+
+<img src="https://img.shields.io/badge/Prompt_Engineering-7A3519?style=for-the-badge&logo=openai&logoColor=E4D6A9" />
+
+<img src="https://img.shields.io/badge/Vibe_Coding-995F2F?style=for-the-badge&logo=githubcopilot&logoColor=E4D6A9" />
+
+</div>
+
+<br>
+
+## 🧠 What I Work With
+
+<div align="center">
+
+| Area | Technologies |
+|---|---|
+| 🎨 Frontend | HTML5 • CSS3 • SCSS • JavaScript |
+| ⚛️ Framework | React.js |
+| ⚙️ Backend | C# • .NET |
+| 🤖 AI | Prompt Engineering • AI-Assisted Development |
+| 🧩 Development | Vibe Coding • Problem Solving |
+| 🛠️ Tools | Git • GitHub • VS Code |
+| 🚀 Deployment | Netlify |
+
+</div>
+
+<br>
+
+## 🚀 Current Focus
 
 ```text
-┌─────────────────────────────────────────────────────────────┐
-│                                                             │
-│  Hello, I'm Rudra J Dave                                   │
-│                                                             │
-│  Full Stack Developer                                      │
-│  React.js Developer                                        │
-│  .NET Developer                                            │
-│  Prompt Engineer                                           │
-│  Vibe Coder                                                │
-│                                                             │
-│  I enjoy building modern web applications,                 │
-│  experimenting with new technologies,                       │
-│  and solving problems through code.                         │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│  [01] Full Stack Development                                 │
+│                                                              │
+│  [02] React.js                                               │
+│                                                              │
+│  [03] JavaScript                                             │
+│                                                              │
+│  [04] .NET / C#                                              │
+│                                                              │
+│  [05] Modern UI / UX                                         │
+│                                                              │
+│  [06] Prompt Engineering                                     │
+│                                                              │
+│  [07] AI-Assisted Development                                │
+│                                                              │
+│  [08] Real-World Applications                                │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
