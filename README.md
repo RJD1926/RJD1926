@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/RJD1926/RJD1926/main/rudra-j-dave-final-static-github.gif](https://github.com/RJD1926/RJD1926/blob/main/rudra-j-dave-sanskrit-fullstack.gif" alt="Rudra J Dave banner" width="100%" />
+<img src="https://raw.githubusercontent.com/RJD1926/RJD1926/main/rudra-j-dave-final-static-github.gif" alt="Rudra J Dave banner" width="100%" />
 
 <h1>Hi there, I'm Rudra J Dave 👨‍💻👋</h1>
 <h3>a.k.a. <a href="https://github.com/RJD1926">@RJD1926</a> on GitHub</h3>
